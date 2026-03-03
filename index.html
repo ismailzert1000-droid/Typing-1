@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>German Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>German Typing Speed Test</h1>
+
+    <div>
+        <label>Select Time:</label>
+        <select id="timerSelect">
+            <option value="30">30 seconds</option>
+            <option value="60">1 minute</option>
+            <option value="120">2 minutes</option>
+            <option value="300">5 minutes</option>
+            <option value="600">10 minutes</option>
+            <option value="1200">20 minutes</option>
+            <option value="1800">30 minutes</option>
+            <option value="3600">60 minutes</option>
+        </select>
+        <button onclick="startTest()">Start</button>
+    </div>
+
+    <h2 id="countdown">Time: 0</h2>
+
+    <div id="textDisplay"></div>
+
+    <textarea id="textInput" placeholder="Start typing here..." disabled></textarea>
+
+    <div id="result"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
